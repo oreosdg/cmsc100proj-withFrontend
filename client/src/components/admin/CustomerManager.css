@@ -1,0 +1,41 @@
+.customer-manager {
+  padding: 20px;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  margin: 20px 0;
+}
+
+.customer-manager h2 {
+  margin-bottom: 10px;
+}
+
+.customer-manager p {
+  font-size: 16px;
+  margin-bottom: 15px;
+  color: black;
+}
+
+.customer-manager table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.customer-manager th,
+.customer-manager td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: left;
+  color: black;
+}
+
+.customer-manager th {
+  background-color: #eee;
+}
+
+.customer-manager tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+
+.customer-manager .error {
+  color: red;
+}

@@ -1,0 +1,120 @@
+.user-profile {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 30px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.08);
+  font-family: "Segoe UI", sans-serif;
+}
+
+.user-profile h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  text-align: center;
+  color: #333;
+}
+
+.user-profile h3 {
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin-bottom: 15px;
+  color: #444;
+}
+
+.user-profile form {
+  background: #fafafa;
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid #eee;
+}
+
+.user-profile label {
+  display: block;
+  font-weight: 600;
+  margin: 12px 0 5px;
+  color: #555;
+}
+
+.user-profile input {
+  width: 100%;
+  padding: 10px;
+  font-size: 1rem;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  outline: none;
+  transition: 0.2s;
+}
+
+.user-profile input:focus {
+  border-color: #4d8cff;
+  box-shadow: 0 0 5px rgba(77, 140, 255, 0.4);
+}
+
+.user-profile button {
+  margin-top: 15px;
+  padding: 10px 20px;
+  background: #4d8cff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.user-profile button:hover {
+  background: #3a74d4;
+}
+
+.user-profile button:disabled {
+  background: #9ab8ff;
+  cursor: not-allowed;
+}
+
+.user-profile ul {
+  list-style: none;
+  padding: 0;
+}
+
+.user-profile li {
+  padding: 15px;
+  background: #fafafa;
+  border: 1px solid #eee;
+  margin-bottom: 12px;
+  border-radius: 8px;
+}
+
+.user-profile strong {
+  color: #333;
+}
+
+.user-profile details {
+  background: #f1f5ff;
+  padding: 10px;
+  border-radius: 6px;
+  margin-top: 10px;
+}
+
+.user-profile summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: #4d6fff;
+}
+
+.user-profile hr {
+  margin-top: 15px;
+  border: none;
+  border-top: 1px solid #ddd;
+}
+
+@media (max-width: 600px) {
+  .user-profile {
+    padding: 20px;
+  }
+
+  .user-profile h2 {
+    font-size: 1.7rem;
+  }
+}
